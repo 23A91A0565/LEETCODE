@@ -687,6 +687,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/23A91A0565/LEETCODE/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/23A91A0565/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/23A91A0565/LEETCODE/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/23A91A0565/LEETCODE/tree/master/0278-first-bad-version) |
 | [0611-valid-triangle-number](https://github.com/23A91A0565/LEETCODE/tree/master/0611-valid-triangle-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/23A91A0565/LEETCODE/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0778-swim-in-rising-water](https://github.com/23A91A0565/LEETCODE/tree/master/0778-swim-in-rising-water) |
@@ -1028,6 +1029,7 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/23A91A0565/LEETCODE/tree/master/0278-first-bad-version) |
 | [1095-find-in-mountain-array](https://github.com/23A91A0565/LEETCODE/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
