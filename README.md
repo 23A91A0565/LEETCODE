@@ -73,6 +73,7 @@
 | [3713-longest-balanced-substring-i](https://github.com/23A91A0565/LEETCODE/tree/master/3713-longest-balanced-substring-i) |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/23A91A0565/LEETCODE/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3838-weighted-word-mapping](https://github.com/23A91A0565/LEETCODE/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/23A91A0565/LEETCODE/tree/master/3894-traffic-signal-color) |
 | [3955-valid-binary-strings-with-cost-limit](https://github.com/23A91A0565/LEETCODE/tree/master/3955-valid-binary-strings-with-cost-limit) |
 ## Dynamic Programming
 |  |
@@ -408,6 +409,7 @@
 | [3775-reverse-words-with-same-vowel-count](https://github.com/23A91A0565/LEETCODE/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3838-weighted-word-mapping](https://github.com/23A91A0565/LEETCODE/tree/master/3838-weighted-word-mapping) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/23A91A0565/LEETCODE/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/23A91A0565/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -898,6 +900,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/23A91A0565/LEETCODE/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/23A91A0565/LEETCODE/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/23A91A0565/LEETCODE/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/23A91A0565/LEETCODE/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
